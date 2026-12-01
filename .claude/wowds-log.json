@@ -376,5 +376,14 @@
   "field": "status",
   "dari": "Cancel (master lama)",
   "ke": "Existing (impor dari Sheet — Sheet sudah Existing, tulisan Cancel 30 Okt dibalik)"
+ },
+ {
+  "tgl": "2026-12-01",
+  "toko": "TOKO SIPATUO SIPATOKKONG / belakang Pasar Karianga",
+  "so": "SULA-GT-WOW-509",
+  "pic": "BINCHA",
+  "field": "toko-baru",
+  "dari": "belum ada di Sheet (508 baris)",
+  "ke": "baris 509: New, Pinrang, kode distr2 08/17/001248, BCP PARE-PARE"
  }
 ]
