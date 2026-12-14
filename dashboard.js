@@ -1469,7 +1469,7 @@ function wowRenameVisit(v){
 }
 function switchTab(t){
   TAB=t;
-  ['rka','beli','stock','pjmds','formula','ned','spg','wow','insight','sales','combo','real'].forEach(x=>{
+  ['rka','beli','stock','pjmds','formula','ned','spg','wow','insight','sales','combo','sfa','real'].forEach(x=>{
     const el=document.getElementById('ntab-'+x);
     if(el){el.classList.toggle('on',x===t);el.classList.toggle(x,true);}
   });
@@ -1483,6 +1483,7 @@ function switchTab(t){
   const sw=document.getElementById('sec-wow');if(sw)sw.style.display=t==='wow'?'block':'none';
   const si=document.getElementById('sec-insight');if(si)si.style.display=t==='insight'?'block':'none';
   const ssl=document.getElementById('sec-sales');if(ssl)ssl.style.display=t==='sales'?'block':'none';
+  const sfa=document.getElementById('sec-sfa');if(sfa)sfa.style.display=t==='sfa'?'block':'none';
   const scb=document.getElementById('sec-combo');if(scb)scb.style.display=t==='combo'?'block':'none';
   const srl=document.getElementById('sec-real');if(srl)srl.style.display=t==='real'?'block':'none';
   render();
@@ -1601,6 +1602,8 @@ function render(){
     renderWowInsight(wowF);
   }else if(TAB==='sales'){
     renderWowSales();
+  }else if(TAB==='sfa'){
+    renderWowSfa();
   }else if(TAB==='combo'){
     renderWowCombo();
   }else if(TAB==='real'){
