@@ -337,3 +337,5 @@ body::before,body::after{display:none!important;}
 .wow-pdf-force .bc-row{grid-template-columns:minmax(90px,150px) 1fr auto!important;}
 .wow-pdf-force .ws-k4{grid-template-columns:repeat(4,1fr)!important;}
 .wow-pdf-capture-head{font-family:Poppins,Helvetica,Arial,sans-serif;}
+
+.ins-w{color:#B5502A;font-weight:700;}
