@@ -93,7 +93,7 @@
 };
   const WOW_SUL_PROV_RANGE={'North Sulawesi':'Bolaang Mongondow → Manado → Kep. Sangihe/Talaud','Gorontalo':'Boalemo → Kota Gorontalo → Pohuwato','Central Sulawesi':'Banggai → Poso → Toli-Toli → Palu','West Sulawesi':'Majene → Mamasa → Mamuju → Pasangkayu','South Sulawesi':'Selayar → Makassar → Bone → Toraja → Palopo','Southeast Sulawesi':'Buton → Kendari → Kolaka → Konawe'};
   /* Warna khas per PIC supaya legenda "punya siapa wilayah ini" gampang dibaca. */
-  const WOW_SUL_PIC_COLOR={'HENDRY':'#2F6F4E','IAN':'#C98A1E','FATUR':'#B4483F','VILO':'#2E6FA3','IMAD':'#1F8A70','WAFI':'#7B4E9E','BINCHA':'#B8743A','LAYWITH':'#6E8F1F','PANCA':'#0E7C86','IMAD GTO':'#94623E'};
+  const WOW_SUL_PIC_COLOR={'HENDRY':'#2F6F4E','IAN':'#C98A1E','FATUR':'#B4483F','VILO':'#2E6FA3','IMAD':'#1F8A70','WAFI':'#7B4E9E','BINCHA':'#B8743A','LAYWITH':'#6E8F1F','PANCA':'#0E7C86','IAN GTO':'#94623E'};
 
   function wowSulEsc(x){return String(x==null?'':x).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
   function wowSulColor(pic){return WOW_SUL_PIC_COLOR[pic]||'#235347';}
